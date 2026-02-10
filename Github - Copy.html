@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BeAdvices</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.top-bar {
+    background: #0b2c4d;
+    color: #fff;
+    padding: 8px 40px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #fff;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0b2c4d;
+}
+
+.logo span {
+    color: #f5b400;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 60px 40px;
+    background: #f4f6f8;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #0b2c4d;
+}
+
+.hero-content h1 span {
+    color: #f5b400;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    color: #666;
+}
+
+.buttons button {
+    padding: 12px 20px;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.primary {
+    background: #0b2c4d;
+    color: #fff;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid #0b2c4d;
+    color: #0b2c4d;
+}
+
+.hero-image {
+    width: 50%;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+}
+
+.services {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    background: #fff;
+}
+
+.service-card {
+    width: 32%;
+    height: 230px;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.service-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(11, 44, 77, 0.75);
+}
+
+.service-text {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    color: #fff;
+    z-index: 1;
+}
+
+.service-text h3 {
+    color: #f5b400;
+    margin-bottom: 10px;
+}
+
+/* About */
+.about {
+    display: flex;
+    align-items: center;
+    padding: 60px 40px;
+    background: #f4f6f8;
+}
+
+.about-text {
+    width: 60%;
+}
+
+.about-text h2 {
+    color: #0b2c4d;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.about-image {
+    width: 40%;
+    text-align: right;
+}
+
+.about-image img {
+    width: 80%;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="top-bar">
+    <span>📞 +1 541-754-3010</span>
+    <span>✉ info@beadvices.com</span>
+</div>
+
+<header>
+    <div class="logo">BE<span>ADVICES</span></div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Portfolio</a>
+        <a href="#">News</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>THE <span>EXPERT</span> GROWE<br>FINANCIAL ADVICE</h1>
+        <p>Lorem ipsum dolor sit amet, ligula magna at etiam aliquet venenatis, sed posuere sem ut sapien laoreet,
+            convallis tincidunt metus a, hendrerit ultrices justo.</p>
+        <div class="buttons">
+            <button class="primary">GET STARTED NOW</button>
+            <button class="secondary">LEARN MORE</button>
+        </div>
+    </div>
+    <div class="hero-image">
+        <img src="C:\Users\student\Downloads\pic.jpg" alt="Business Man">
+    </div>
+</section>
+
+<section class="services">
+
+    <div class="service-card">
+        <img src="C:\Users\student\Downloads\good.jpg" alt="Service 1">
+        <div class="service-text">
+            <h3>We Innovate</h3>
+            <p>We believe that specialization is the key element to the success.</p>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <img src="C:\Users\student\Downloads\deal.jpg" alt="Service 2">
+        <div class="service-text">
+            <h3>Performance</h3>
+            <p>We believe that specialization is the key element to the success.</p>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <img src="C:\Users\student\Downloads\happy.jpg" alt="Service 3">
+        <div class="service-text">
+            <h3>A Full Service</h3>
+            <p>We believe that specialization is the key element to the success.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<section class="about">
+    <div class="about-text">
+        <h2>We have 15 years experiences &<br>We provide best solution for grow your business</h2>
+        <p style="margin-bottom: 1.5rem;">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Vivamus vehicula purus at lacus pretium, at tincidunt sapien facilisis,
+            nec fermentum erat suscipit, vel malesuada nulla erat nec ipsum.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Curabitur vel lorem nec nulla gravida placerat a in nunc,
+            sed faucibus augue fermentum sed.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Integer at ipsum vitae libero viverra gravida sed non est,
+            ut consequat nunc.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Duis ut ligula nec sapien aliquet dictum sed at lorem,
+            nec ullamcorper odio.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Pellentesque habitant morbi tristique senectus et netus et malesuada
+            fames ac turpis egestas.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Sed non magna vitae velit facilisis tempor ut sit amet augue.
+        </p>
+        
+        <p style="margin-bottom: 1.5rem;">
+            Aliquam erat volutpat, et volutpat erat efficitur sed.
+        </p>
+        
+        
+    </div>
+    <div class="about-image">
+        <img src="C:\Users\student\Downloads\picwoman.jpg" alt="Business Woman">
+    </div>
+</section>
+
+</body>
+</html>
